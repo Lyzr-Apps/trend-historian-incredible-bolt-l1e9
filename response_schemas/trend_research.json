@@ -1,0 +1,44 @@
+{
+  "agent_name": "Trend & History Research Agent",
+  "agent_id": "6999e36bf58fca5d80ddbf56",
+  "description": "Searches the web for current trending topics with engagement metrics, then identifies historically meaningful events that parallel or echo the trend, producing a research brief with story angle.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trend_summary": {
+      "topic": "string",
+      "current_relevance": "string",
+      "engagement_metrics": "string",
+      "source_platforms": "string",
+      "viral_potential": "string"
+    },
+    "historical_match": {
+      "event_name": "string",
+      "era": "string",
+      "story_angle": "string",
+      "relevance_score": "string",
+      "key_facts": "string",
+      "emotional_hook": "string"
+    },
+    "narrative_bridge": "string"
+  },
+  "example_response": {
+    "trend_summary": {
+      "topic": "sample string",
+      "current_relevance": "sample string",
+      "engagement_metrics": "sample string",
+      "source_platforms": "sample string",
+      "viral_potential": "sample string"
+    },
+    "historical_match": {
+      "event_name": "sample string",
+      "era": "sample string",
+      "story_angle": "sample string",
+      "relevance_score": "sample string",
+      "key_facts": "sample string",
+      "emotional_hook": "sample string"
+    },
+    "narrative_bridge": "sample string"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "agent_name": "Viral Metadata Agent",
+  "agent_id": "6999e36bb2c7fe30cb60b3ce",
+  "description": "Generates platform-specific viral metadata for YouTube Shorts, TikTok, and Instagram Reels including optimized titles, descriptions, hashtag sets, thumbnail text suggestions, posting time recommendations, and CTA overlays.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "youtube_shorts": {
+      "title": "string",
+      "description": "string",
+      "hashtags": "string",
+      "thumbnail_text": "string",
+      "cta_overlay": "string",
+      "posting_time": "string"
+    },
+    "tiktok": {
+      "title": "string",
+      "description": "string",
+      "hashtags": "string",
+      "thumbnail_text": "string",
+      "cta_overlay": "string",
+      "posting_time": "string"
+    },
+    "instagram_reels": {
+      "title": "string",
+      "description": "string",
+      "hashtags": "string",
+      "thumbnail_text": "string",
+      "cta_overlay": "string",
+      "posting_time": "string"
+    },
+    "cross_platform_strategy": "string"
+  },
+  "example_response": {
+    "youtube_shorts": {
+      "title": "sample string",
+      "description": "sample string",
+      "hashtags": "sample string",
+      "thumbnail_text": "sample string",
+      "cta_overlay": "sample string",
+      "posting_time": "sample string"
+    },
+    "tiktok": {
+      "title": "sample string",
+      "description": "sample string",
+      "hashtags": "sample string",
+      "thumbnail_text": "sample string",
+      "cta_overlay": "sample string",
+      "posting_time": "sample string"
+    },
+    "instagram_reels": {
+      "title": "sample string",
+      "description": "sample string",
+      "hashtags": "sample string",
+      "thumbnail_text": "sample string",
+      "cta_overlay": "sample string",
+      "posting_time": "sample string"
+    },
+    "cross_platform_strategy": "sample string"
+  }
+}

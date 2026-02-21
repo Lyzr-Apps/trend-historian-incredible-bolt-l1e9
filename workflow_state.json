@@ -1,0 +1,42 @@
+{
+  "app_name": "StoryForge AI",
+  "pattern": "manager-subagent",
+  "manager_agent_id": "6999e37fd3d55ea1a1fd6f55",
+  "agent_ids": {
+    "story_package_coordinator": "6999e37fd3d55ea1a1fd6f55",
+    "trend_research_agent": "6999e36bf58fca5d80ddbf56",
+    "creative_script_agent": "6999e36b766eae71f9d24879",
+    "viral_metadata_agent": "6999e36bb2c7fe30cb60b3ce"
+  },
+  "agents": [
+    {
+      "id": "6999e37fd3d55ea1a1fd6f55",
+      "name": "Story Package Coordinator",
+      "role": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "6999e36bf58fca5d80ddbf56",
+      "name": "Trend & History Research Agent",
+      "role": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "6999e36b766eae71f9d24879",
+      "name": "Creative Script Agent",
+      "role": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "6999e36bb2c7fe30cb60b3ce",
+      "name": "Viral Metadata Agent",
+      "role": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    }
+  ],
+  "status": "complete"
+}

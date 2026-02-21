@@ -1,0 +1,98 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Topic/Trend",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Story Package Coordinator",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "trend_research_agent",
+        "type": "Agent",
+        "label": "Trend & History Research Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "creative_script_agent",
+        "type": "Agent",
+        "label": "Creative Script Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "viral_metadata_agent",
+        "type": "Agent",
+        "label": "Viral Metadata Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Story Package Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "trend_research_agent" },
+      { "source": "manager_agent", "target": "creative_script_agent" },
+      { "source": "manager_agent", "target": "viral_metadata_agent" },
+      { "source": "trend_research_agent", "target": "output_node" },
+      { "source": "creative_script_agent", "target": "output_node" },
+      { "source": "viral_metadata_agent", "target": "output_node" }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "manager_agent",
+      "agent_id": "6999e37fd3d55ea1a1fd6f55",
+      "name": "Story Package Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6999e36bf58fca5d80ddbf56",
+        "6999e36b766eae71f9d24879",
+        "6999e36bb2c7fe30cb60b3ce"
+      ]
+    },
+    {
+      "node_id": "trend_research_agent",
+      "agent_id": "6999e36bf58fca5d80ddbf56",
+      "name": "Trend & History Research Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "node_id": "creative_script_agent",
+      "agent_id": "6999e36b766eae71f9d24879",
+      "name": "Creative Script Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.75,
+      "top_p": 0.95
+    },
+    {
+      "node_id": "viral_metadata_agent",
+      "agent_id": "6999e36bb2c7fe30cb60b3ce",
+      "name": "Viral Metadata Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.9
+    }
+  ]
+}

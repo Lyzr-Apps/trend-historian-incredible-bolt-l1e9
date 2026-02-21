@@ -1,0 +1,62 @@
+{
+  "agent_name": "Creative Script Agent",
+  "agent_id": "6999e36b766eae71f9d24879",
+  "description": "Produces the full creative package: scene-by-scene breakdown with timing optimized for 30-60s, animation-specific prompts, voiceover script with pacing and tone notes, engagement hooks, pattern interrupts, and background music suggestions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scenes": [
+      {
+        "scene_number": "string",
+        "duration": "string",
+        "visual_description": "string",
+        "transition": "string",
+        "engagement_hook": "string",
+        "animation_prompt": "string"
+      }
+    ],
+    "voiceover_script": {
+      "full_script": "string",
+      "pacing_notes": "string",
+      "tone_direction": "string",
+      "pattern_interrupts": "string"
+    },
+    "music_suggestions": [
+      {
+        "scene_reference": "string",
+        "mood": "string",
+        "bpm": "string",
+        "genre": "string",
+        "example_tracks": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "scenes": [
+      {
+        "scene_number": "sample string",
+        "duration": "sample string",
+        "visual_description": "sample string",
+        "transition": "sample string",
+        "engagement_hook": "sample string",
+        "animation_prompt": "sample string"
+      }
+    ],
+    "voiceover_script": {
+      "full_script": "sample string",
+      "pacing_notes": "sample string",
+      "tone_direction": "sample string",
+      "pattern_interrupts": "sample string"
+    },
+    "music_suggestions": [
+      {
+        "scene_reference": "sample string",
+        "mood": "sample string",
+        "bpm": "sample string",
+        "genre": "sample string",
+        "example_tracks": "sample string"
+      }
+    ]
+  }
+}

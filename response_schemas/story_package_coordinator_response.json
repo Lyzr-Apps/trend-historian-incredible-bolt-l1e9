@@ -1,0 +1,18 @@
+{
+  "agent_name": "Story Package Coordinator",
+  "agent_id": "6999e37fd3d55ea1a1fd6f55",
+  "description": "Coordinates the three sub-agents (Trend Research, Creative Script, Viral Metadata), routes the user's topic/trend request, and aggregates all outputs into a unified story package with a consistent narrative thread.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "package_title": "string",
+    "package_summary": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "package_title": "sample string",
+    "package_summary": "sample string",
+    "status": "sample string"
+  }
+}
